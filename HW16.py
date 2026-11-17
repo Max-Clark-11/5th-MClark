@@ -47,6 +47,8 @@ RandomList.append(random.randint(1, 10))
 #9. Sort the list from lowest to highest and then print the 4th number in the list again.
 
 RandomList.sort(reverse = False)
+print(RandomList)
+print(RandomList[3])
 
 #10. Create a while loop that starts at 1, prints i and then adds i to itself until it is greater than 100.
 
